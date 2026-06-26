@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save Our Wildlife</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+
+  <div class="page-root" role="main">
+
+    <header>
+      <div class="page-badge" aria-label="Conservation initiative">
+        <i class="ti ti-leaf" aria-hidden="true"></i>
+        Conservation Initiative
+      </div>
+      <h1>Save Our Wildlife</h1>
+      <p class="tagline">Every species matters. Every action counts.</p>
+    </header>
+
+    <div class="video-card" role="region" aria-label="Wildlife video player">
+
+      <div class="video-wrapper">
+        <video
+          id="wildlife-video"
+          controls
+          preload="metadata"
+          aria-label="Wildlife conservation video"
+          tabindex="0"
+        >
+          <source src="wildlife.mp4" type="video/mp4" />
+          <p>Your browser does not support HTML5 video.
+             <a href="wildlife.mp4">Download the video</a> instead.</p>
+        </video>
+        <div class="video-placeholder" id="placeholder" aria-hidden="true">
+          <i class="ti ti-player-play"></i>
+          <p>Wildlife.mp4 — press play to watch</p>
+        </div>
+      </div>
+
+      <div class="video-controls-bar">
+        <button
+          class="btn-toggle"
+          id="toggleBtn"
+          aria-controls="wildlife-video"
+          aria-label="Play or hide the wildlife video"
+        >
+          <i class="ti ti-player-play" id="btnIcon" aria-hidden="true"></i>
+          <span id="btnText">Play video</span>
+        </button>
+
+        <span class="status-label">
+          <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+          <span id="statusText" aria-live="polite" aria-atomic="true">Video ready</span>
+        </span>
+      </div>
+
+      <div class="description-section">
+        <h2>About this video</h2>
+        <p>
+          This short film takes you into the heart of endangered ecosystems,
+          showcasing the extraordinary animals at risk of extinction and the dedicated
+          conservationists working tirelessly to protect them. Together, we can make
+          a difference — before it is too late.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="info-grid" role="list" aria-label="Conservation statistics">
+      <div class="info-card" role="listitem">
+        <span class="num">1M+</span>
+        <span class="lbl">Species at risk</span>
+      </div>
+      <div class="info-card" role="listitem">
+        <span class="num">42K</span>
+        <span class="lbl">Protected areas</span>
+      </div>
+      <div class="info-card" role="listitem">
+        <span class="num">80%</span>
+        <span class="lbl">Biodiversity in forests</span>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Save Our Wildlife Foundation &mdash; All rights reserved.</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
